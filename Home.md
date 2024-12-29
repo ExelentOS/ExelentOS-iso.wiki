@@ -2,6 +2,8 @@
 
 ![ExelentOS Logo](https://exelentos.github.io/images/bg.png)
 
+this is a mirror of the already existing [wiki](https://exelentos.github.io/wiki)
+
 ## About ExelentOS
 
 ExelentOS is a user-friendly, Arch Linux-based distribution featuring the latest **KDE Plasma 6 desktop environment**. Built with simplicity, stability, and performance in mind, ExelentOS is tailored for both new and experienced users.
