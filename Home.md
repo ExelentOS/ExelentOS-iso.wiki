@@ -61,13 +61,6 @@ Encountered a problem? Check our troubleshooting guides for solutions to common 
 
 - [Troubleshooting Guide](https://github.com/exelentos/exelentos-iso/wiki/Troubleshooting)
 
----
-
-## Contributing to ExelentOS
-
-We welcome community contributions! Learn how you can help improve ExelentOS by contributing code, documentation, or ideas.
-
-- [Contributing Guide](https://github.com/exelentos/exelentos-iso/wiki/Contributing)
 
 ---
 
